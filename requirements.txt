@@ -1,0 +1,7 @@
+mcp
+langchain
+langgraph
+langchain-mcp-adapters
+python-dotenv
+langchain-google-genai
+deepagents
